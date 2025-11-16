@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset = "UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel = stylesheet href = "styles.css">
+<script src = "script.js" defer></script>
+<title>Tip Calculator</title>
+</head>
+<body>
+    <div class = "tipCalculator">
+        <h1 id ="title" style = "font-family: 'Times New Roman', Times, serif"><b>TIP CALCULATOR</b></h1>
+        <p id = "intro" style = "font-size: 18px;">Enter the bill amount and tip percentage to calculate the total</p>
+        <div class = inputSection>
+            <p id = "into">Bill Amount: </p>
+            <input type = "number" id = "billAmount" placeholder = "Enter Bill Amount">
+            <p id="intro">Tip Percentage: </p>
+            <input type = "number" id = "tipPercentage" placeholder = "Enter Tip Percentage"><br>
+            <button id="calculate">Calculate</button>
+            <div class = "total">
+            <p><b>Total:</b></p>
+            <input type="Number" id="totalDisplay" style = "display:none;" readonly>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
